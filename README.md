@@ -1,16 +1,11 @@
-# kuwafu
+## kuwafu
 
-仮想化基盤（Proxmox VE）を主軸に、閉域ネットワーク、ローカル推論基盤、データ同期・自律自動化システムの設計・運用を行っています。  
-日常のワークフローやシステム構築において、生成AI・ローカルLLM・エージェント技術を多用するスタイルです。
+仮想化基盤（Proxmox VE）の構築・運用と、Rust / C++20 を用いた低レイヤー領域のシステム開発を行っています。
+日常の運用やワークフローにおいては、省リソース・高透明で自律的に回る構成を重視しています。
 
----
-
-### Focus & Interests
-
-* **Infrastructure & Virtualization:** Proxmox VE (KVM / LXC), Linux, Storage Integration
-* **Networking & Security:** Mesh VPN (Tailscale), DNS-01 ACME, Zero-Trust / Private Network
-* **Local Inference & Automation:** llama.cpp, faster-whisper, Model Context Protocol (MCP), systemd
-
----
+### 主な領域・技術スタック
+* **仮想化・基盤:** Proxmox VE (KVM / LXC), Linux, ZFS / ストレージ統合
+* **低レイヤー開発:** Rust, C++20, ユーザー空間仮想ファイルシステム (FUSE / cfapi), 日本語入力エンジン (Fcitx5)
+* **自動化・パイプライン:** systemd, 音声・テキスト処理, CalDAV / データ同期
 
 主要な成果物や運用システムは、下の **Pinned Repositories** を参照してください。
