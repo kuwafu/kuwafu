@@ -9,9 +9,9 @@
 * **自動化・パイプライン:** systemd, 音声・テキスト処理, CalDAV / データ同期
 
 主要な成果物や運用システムは、下の **Pinned Repositories** を参照してください。
+Icon: SunnyClockwork (CC BY-SA 3.0)
 ```text
     _,,..,,,,_
    / ,' 3  `ヽｰっ
   l   ⊃ ⌒_つ
    `'ｰ---‐'''''"
-Icon: SunnyClockwork (CC BY-SA 3.0)
