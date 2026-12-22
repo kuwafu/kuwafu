@@ -14,3 +14,4 @@
    / ,' 3  `ヽｰっ
   l   ⊃ ⌒_つ
    `'ｰ---‐'''''"
+Icon: SunnyClockwork (CC BY-SA 3.0)
